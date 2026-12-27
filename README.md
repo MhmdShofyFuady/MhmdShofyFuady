@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1f2937&height=200&text=Welcome%20to%20Shofy%27s%20GitHub&fontColor=ffffff&fontSize=36" width="80%" alt="banner" />
+<img src="./banner.jpg" width="100%" alt="Welcome to my GitHub" />
 
 ---
 
