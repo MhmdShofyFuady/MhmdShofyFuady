@@ -14,7 +14,7 @@
 
 ## About me
 
-Halo, saya **NAMA_KAMU**, mahasiswa Informatika semester 5 di UIN Gus Dur Pekalongan.<br>
+Halo, saya Muhammad Shofy Fuady, mahasiswa Informatika semester 5 di UIN Gus Dur Pekalongan.<br>
 Tertarik membangun aplikasi yang rapi, berguna, dan mudah dipakai.
 
 **Web Development<br>Machine Learning<br>Internet of Things<br>UI/UX Design**
