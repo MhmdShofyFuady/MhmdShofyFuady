@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1f2937&height=200&text=Welcome%20to%20My%20GitHub&fontColor=ffffff&fontSize=36" width="80%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1f2937&height=200&text=Welcome%20to%20Shofy%27s%20GitHub&fontColor=ffffff&fontSize=36" width="80%" alt="banner" />
 
 ---
 
@@ -8,13 +8,13 @@
 
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/opikbagianig)
 [![WhatsApp](https://img.shields.io/badge/WHATSAPP-000000?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285867136377)
-[![Email](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL_shofyfuady07@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shofyfuady07@gmail.com)
 
 ---
 
 ## About me
 
-Halo, saya Muhammad Shofy Fuady, mahasiswa Informatika semester 5 di UIN Gus Dur Pekalongan.<br>
+Halo, saya **Muhammad Shofy Fuady**, mahasiswa Informatika semester 5 di UIN Gus Dur Pekalongan.<br>
 Tertarik membangun aplikasi yang rapi, berguna, dan mudah dipakai.
 
 **Web Development<br>Machine Learning<br>Internet of Things<br>UI/UX Design**
@@ -35,19 +35,19 @@ Tertarik membangun aplikasi yang rapi, berguna, dan mudah dipakai.
 
 ## Statistics
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=dark" alt="bahasa" />
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=dark" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MhmdShofyFuady&layout=compact&theme=dark" alt="bahasa" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MhmdShofyFuady&show_icons=true&theme=dark" alt="stats" />
 
 ---
 
 ### 🔥 Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=USERNAME&theme=dark" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=MhmdShofyFuady&theme=dark" alt="streak" />
 
 ---
 
 ### 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=high-contrast" width="90%" alt="graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MhmdShofyFuady&theme=high-contrast" width="90%" alt="graph" />
 
 </div>
