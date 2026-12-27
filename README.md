@@ -1,0 +1,53 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1f2937&height=200&text=Welcome%20to%20My%20GitHub&fontColor=ffffff&fontSize=36" width="80%" alt="banner" />
+
+---
+
+### 🔗 Connect with me
+
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/IG_KAMU)
+[![WhatsApp](https://img.shields.io/badge/WHATSAPP-000000?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/62NOMOR_KAMU)
+[![Email](https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL_KAMU)
+
+---
+
+## About me
+
+Halo, saya **NAMA_KAMU**, mahasiswa Informatika semester 5 di UIN Gus Dur Pekalongan.<br>
+Tertarik membangun aplikasi yang rapi, berguna, dan mudah dipakai.
+
+**Web Development<br>Machine Learning<br>Internet of Things<br>UI/UX Design**
+
+---
+
+## Technologies
+
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/FIGMA-000000?style=for-the-badge&logo=figma&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
+
+---
+
+## Statistics
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=dark" alt="bahasa" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=dark" alt="stats" />
+
+---
+
+### 🔥 Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=USERNAME&theme=dark" alt="streak" />
+
+---
+
+### 📈 Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=high-contrast" width="90%" alt="graph" />
+
+</div>
