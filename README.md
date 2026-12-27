@@ -35,8 +35,8 @@ Tertarik membangun aplikasi yang rapi, berguna, dan mudah dipakai.
 
 ## Statistics
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MhmdShofyFuady&layout=compact&theme=dark" alt="bahasa" />
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MhmdShofyFuady&show_icons=true&theme=dark" alt="stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MhmdShofyFuady&layout=compact&theme=dark" alt="bahasa" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=MhmdShofyFuady&show_icons=true&theme=dark" alt="stats" />
 
 ---
 
@@ -48,6 +48,6 @@ Tertarik membangun aplikasi yang rapi, berguna, dan mudah dipakai.
 
 ### 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MhmdShofyFuady&theme=high-contrast" width="90%" alt="graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MhmdShofyFuady&theme=github_dark" width="90%" alt="graph" />
 
 </div>
